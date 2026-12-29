@@ -18,7 +18,7 @@
       "Nível de senioridade perfeito (Estágio/Júnior/Trainee)",
       "Modalidade 100% Remota (máxima conveniência)",
       "Título altamente aderente à trilha 'Estágio em Desenvolvimento de Software & Web'",
-      "Competências encontradas (4): metodologias ágeis, gestão de ti, sistemas de informação, automação"
+      "Competências encontradas (4): sistemas de informação, automação, gestão de ti, metodologias ágeis"
     ],
     "published_at": "2026-05-25T17:55:42.459Z",
     "raw_data": {
@@ -60,7 +60,7 @@
     "score_reasons": [
       "Nível de senioridade perfeito (Estágio/Júnior/Trainee)",
       "Localizada na Região Metropolitana de Fortaleza",
-      "Competências encontradas (5): redes de computadores, sistemas de informação, redes, windows"
+      "Competências encontradas (5): sistemas de informação, windows, redes de computadores, hardware"
     ],
     "published_at": "2026-12-10T13:50:17.927Z",
     "raw_data": {
@@ -129,30 +129,6 @@
     "raw_data": {}
   },
   {
-    "id": "li_4487577450",
-    "title": "Software Development Engineer Intern, Amazon University Talent Acquisition",
-    "company": "Amazon",
-    "location": "São Paulo e Região",
-    "city": "",
-    "state": "",
-    "is_remote": true,
-    "modality": "Remoto",
-    "url": "https://br.linkedin.com/jobs/view/software-development-engineer-intern-amazon-university-talent-acquisition-at-amazon-4487577450",
-    "source": "LinkedIn",
-    "description": "",
-    "seniority": "",
-    "track_matched": "Estágio em Desenvolvimento de Software & Web",
-    "match_score": 60.0,
-    "score_reasons": [
-      "Nível de senioridade perfeito (Estágio/Júnior/Trainee)",
-      "Modalidade 100% Remota (máxima conveniência)",
-      "Título altamente aderente à trilha 'Estágio em Desenvolvimento de Software & Web'",
-      "Competências encontradas (1): talent acquisition"
-    ],
-    "published_at": "Há 2 semanas",
-    "raw_data": {}
-  },
-  {
     "id": "gupy_12072767",
     "title": "Estágio de Suporte Acadêmico",
     "company": "Instituto Infnet - Venha ser estagiário ou trainee!",
@@ -210,7 +186,30 @@
       "Localizada na Região Metropolitana de Fortaleza",
       "Título altamente aderente à trilha 'Estágio em TI, Suporte Técnico & Redes'"
     ],
-    "published_at": "Há 5 dias",
+    "published_at": "Há 6 dias",
+    "raw_data": {}
+  },
+  {
+    "id": "li_3",
+    "title": "Estagiário(a) de Processos",
+    "company": "Trust Control",
+    "location": "Fortaleza, CE",
+    "city": "Fortaleza",
+    "state": "CE",
+    "is_remote": false,
+    "modality": "Presencial",
+    "url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-a-de-processos-at-trust-control-4492650965",
+    "source": "LinkedIn",
+    "description": "",
+    "seniority": "",
+    "track_matched": "Estágio em Gestão de Projetos, Scrum & Agilidade",
+    "match_score": 55.0,
+    "score_reasons": [
+      "Nível de senioridade perfeito (Estágio/Júnior/Trainee)",
+      "Localizada na Região Metropolitana de Fortaleza",
+      "Título altamente aderente à trilha 'Estágio em Gestão de Projetos, Scrum & Agilidade'"
+    ],
+    "published_at": "Há 1 mês",
     "raw_data": {}
   },
   {
@@ -353,48 +352,25 @@
   },
   {
     "id": "li_3",
-    "title": "Estagiário(a) de Processos",
-    "company": "Trust Control",
-    "location": "Fortaleza, CE",
-    "city": "Fortaleza",
-    "state": "CE",
-    "is_remote": false,
-    "modality": "Presencial",
-    "url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-a-de-processos-at-trust-control-4492650965",
-    "source": "LinkedIn",
-    "description": "",
-    "seniority": "",
-    "track_matched": "Estágio em Gestão de Projetos, Scrum & Agilidade",
-    "match_score": 55.0,
-    "score_reasons": [
-      "Nível de senioridade perfeito (Estágio/Júnior/Trainee)",
-      "Localizada na Região Metropolitana de Fortaleza",
-      "Título altamente aderente à trilha 'Estágio em Gestão de Projetos, Scrum & Agilidade'"
-    ],
-    "published_at": "Há 1 mês",
-    "raw_data": {}
-  },
-  {
-    "id": "li_3",
-    "title": "Estágio em Engenharia de Software",
-    "company": "Samsung Brasil",
-    "location": "Campinas e Região",
+    "title": "Estágio em TI e Suporte Operacional",
+    "company": "SINERGIA Condominial",
+    "location": "Salvador, BA",
     "city": "",
     "state": "",
     "is_remote": true,
     "modality": "Remoto",
-    "url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-em-engenharia-de-software-at-samsung-brasil-4490927021",
+    "url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-em-ti-e-suporte-operacional-at-sinergia-atc-condominium-engineering-4407610774",
     "source": "LinkedIn",
     "description": "",
     "seniority": "",
-    "track_matched": "Estágio em Desenvolvimento de Software & Web",
+    "track_matched": "Estágio em TI, Suporte Técnico & Redes",
     "match_score": 55.0,
     "score_reasons": [
       "Nível de senioridade perfeito (Estágio/Júnior/Trainee)",
       "Modalidade 100% Remota (máxima conveniência)",
-      "Título altamente aderente à trilha 'Estágio em Desenvolvimento de Software & Web'"
+      "Título altamente aderente à trilha 'Estágio em TI, Suporte Técnico & Redes'"
     ],
-    "published_at": "Há 2 semanas",
+    "published_at": "Há 8 meses",
     "raw_data": {}
   },
   {
@@ -422,14 +398,14 @@
   },
   {
     "id": "li_3",
-    "title": "Estagiário em Desenvolvimento de Sistemas",
-    "company": "Itix",
-    "location": "Vitória, ES",
+    "title": "Estágio - Setor TI (Desenvolvimento)",
+    "company": "Cedisa Central de Aço",
+    "location": "Serra, ES",
     "city": "",
     "state": "",
     "is_remote": true,
     "modality": "Remoto",
-    "url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-em-desenvolvimento-de-sistemas-at-itix-4505478579",
+    "url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-setor-ti-desenvolvimento-at-cedisa-central-de-a%C3%A7o-s-a-4485510564",
     "source": "LinkedIn",
     "description": "",
     "seniority": "",
@@ -440,28 +416,28 @@
       "Modalidade 100% Remota (máxima conveniência)",
       "Título altamente aderente à trilha 'Estágio em Desenvolvimento de Software & Web'"
     ],
-    "published_at": "Há 6 dias",
+    "published_at": "Há 1 mês",
     "raw_data": {}
   },
   {
     "id": "li_3",
-    "title": "Estágio em Desenvolvimento de Software",
-    "company": "Gertec",
-    "location": "São Paulo, SP",
+    "title": "Estagiário de Suporte de TI",
+    "company": "Place Tecnologia e Inovação S.A.",
+    "location": "Brasília, DF",
     "city": "",
     "state": "",
     "is_remote": true,
     "modality": "Remoto",
-    "url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-em-desenvolvimento-de-software-at-gertec-4496161022",
+    "url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-de-suporte-de-ti-at-place-tecnologia-e-inova%C3%A7%C3%A3o-s-a-4497869905",
     "source": "LinkedIn",
     "description": "",
     "seniority": "",
-    "track_matched": "Estágio em Desenvolvimento de Software & Web",
+    "track_matched": "Estágio em TI, Suporte Técnico & Redes",
     "match_score": 55.0,
     "score_reasons": [
       "Nível de senioridade perfeito (Estágio/Júnior/Trainee)",
       "Modalidade 100% Remota (máxima conveniência)",
-      "Título altamente aderente à trilha 'Estágio em Desenvolvimento de Software & Web'"
+      "Título altamente aderente à trilha 'Estágio em TI, Suporte Técnico & Redes'"
     ],
     "published_at": "Há 3 semanas",
     "raw_data": {}
@@ -491,14 +467,14 @@
   },
   {
     "id": "li_3",
-    "title": "Estagiário de desenvolvimento",
-    "company": "Grupo Ergon",
-    "location": "Curitiba, PR",
+    "title": "ESTÁGIO EM DESENVOLVIMENTO DE SOFTWARE MOBILE IMS (AP TEAM)",
+    "company": "Sidia Instituto de Ciência e Tecnologia",
+    "location": "Manaus, AM",
     "city": "",
     "state": "",
     "is_remote": true,
     "modality": "Remoto",
-    "url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-de-desenvolvimento-at-grupo-ergon-4500314898",
+    "url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-em-desenvolvimento-de-software-mobile-ims-ap-team-at-sidia-instituto-de-ci%C3%AAncia-e-tecnologia-4495062286",
     "source": "LinkedIn",
     "description": "",
     "seniority": "",
@@ -508,66 +484,20 @@
       "Nível de senioridade perfeito (Estágio/Júnior/Trainee)",
       "Modalidade 100% Remota (máxima conveniência)",
       "Título altamente aderente à trilha 'Estágio em Desenvolvimento de Software & Web'"
-    ],
-    "published_at": "Há 2 semanas",
-    "raw_data": {}
-  },
-  {
-    "id": "li_3",
-    "title": "Estágio em Desenvolvimento de Software (IHM)",
-    "company": "Alstom",
-    "location": "São Paulo e Região",
-    "city": "",
-    "state": "",
-    "is_remote": true,
-    "modality": "Remoto",
-    "url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-em-desenvolvimento-de-software-ihm-at-alstom-4503847500",
-    "source": "LinkedIn",
-    "description": "",
-    "seniority": "",
-    "track_matched": "Estágio em Desenvolvimento de Software & Web",
-    "match_score": 55.0,
-    "score_reasons": [
-      "Nível de senioridade perfeito (Estágio/Júnior/Trainee)",
-      "Modalidade 100% Remota (máxima conveniência)",
-      "Título altamente aderente à trilha 'Estágio em Desenvolvimento de Software & Web'"
-    ],
-    "published_at": "Há 5 dias",
-    "raw_data": {}
-  },
-  {
-    "id": "li_4490906199",
-    "title": "Estagio em Setor Pessoal",
-    "company": "WR ENGENHARIA",
-    "location": "Juazeiro do Norte, CE",
-    "city": "",
-    "state": "CE",
-    "is_remote": true,
-    "modality": "Remoto",
-    "url": "https://br.linkedin.com/jobs/view/estagio-em-setor-pessoal-at-wr-engenharia-4490906199",
-    "source": "LinkedIn",
-    "description": "",
-    "seniority": "",
-    "track_matched": "Estágio em TI, Suporte Técnico & Redes",
-    "match_score": 55.0,
-    "score_reasons": [
-      "Nível de senioridade perfeito (Estágio/Júnior/Trainee)",
-      "Modalidade 100% Remota (máxima conveniência)",
-      "Título altamente aderente à trilha 'Estágio em TI, Suporte Técnico & Redes'"
     ],
     "published_at": "Há 1 mês",
     "raw_data": {}
   },
   {
     "id": "li_3",
-    "title": "Estágio em Desenvolvimento de Software",
-    "company": "Tecnol Sistemas de Automação",
+    "title": "Estágio em Desenvolvimento – Hub Geointeligência",
+    "company": "Brandt - Legacy by Strategy",
     "location": "Nova Lima, MG",
     "city": "",
     "state": "",
     "is_remote": true,
     "modality": "Remoto",
-    "url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-em-desenvolvimento-de-software-at-tecnol-sistemas-de-automa%C3%A7%C3%A3o-4498853047",
+    "url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-em-desenvolvimento-%E2%80%93-hub-geointelig%C3%AAncia-at-brandt-meio-ambiente-ltda-4491038023",
     "source": "LinkedIn",
     "description": "",
     "seniority": "",
@@ -578,7 +508,7 @@
       "Modalidade 100% Remota (máxima conveniência)",
       "Título altamente aderente à trilha 'Estágio em Desenvolvimento de Software & Web'"
     ],
-    "published_at": "Há 3 semanas",
+    "published_at": "Há 1 mês",
     "raw_data": {}
   },
   {
@@ -606,14 +536,14 @@
   },
   {
     "id": "li_3",
-    "title": "ESTÁGIO EM DESENVOLVIMENTO DE SOFTWARE MOBILE IMS (AP TEAM)",
-    "company": "Sidia Instituto de Ciência e Tecnologia",
-    "location": "Manaus, AM",
+    "title": "Estagiário de Desenvolvimento",
+    "company": "Conceito Engenharia",
+    "location": "Belo Horizonte e Região",
     "city": "",
     "state": "",
     "is_remote": true,
     "modality": "Remoto",
-    "url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-em-desenvolvimento-de-software-mobile-ims-ap-team-at-sidia-instituto-de-ci%C3%AAncia-e-tecnologia-4495062286",
+    "url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-de-desenvolvimento-at-conceito-engenharia-4470227147",
     "source": "LinkedIn",
     "description": "",
     "seniority": "",
@@ -624,19 +554,42 @@
       "Modalidade 100% Remota (máxima conveniência)",
       "Título altamente aderente à trilha 'Estágio em Desenvolvimento de Software & Web'"
     ],
-    "published_at": "Há 1 mês",
+    "published_at": "Há 3 meses",
     "raw_data": {}
   },
   {
     "id": "li_3",
-    "title": "Estagiário em Desenvolvimento de Software",
-    "company": "4DF Connect",
-    "location": "São Paulo, SP",
+    "title": "Estágio em Desenvolvimento de Software (IHM)",
+    "company": "Alstom",
+    "location": "São Paulo e Região",
     "city": "",
     "state": "",
     "is_remote": true,
     "modality": "Remoto",
-    "url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-em-desenvolvimento-de-software-at-4df-connect-4475337568",
+    "url": "https://br.linkedin.com/jobs/view/est%C3%A1gio-em-desenvolvimento-de-software-ihm-at-alstom-4503847500",
+    "source": "LinkedIn",
+    "description": "",
+    "seniority": "",
+    "track_matched": "Estágio em Desenvolvimento de Software & Web",
+    "match_score": 55.0,
+    "score_reasons": [
+      "Nível de senioridade perfeito (Estágio/Júnior/Trainee)",
+      "Modalidade 100% Remota (máxima conveniência)",
+      "Título altamente aderente à trilha 'Estágio em Desenvolvimento de Software & Web'"
+    ],
+    "published_at": "Há 5 dias",
+    "raw_data": {}
+  },
+  {
+    "id": "li_3",
+    "title": "Estagiário(a) de Desenvolvimento (Trainee)",
+    "company": "LEVTY",
+    "location": "Juiz de Fora, MG",
+    "city": "",
+    "state": "",
+    "is_remote": true,
+    "modality": "Remoto",
+    "url": "https://br.linkedin.com/jobs/view/estagi%C3%A1rio-a-de-desenvolvimento-trainee-at-levty-4478077097",
     "source": "LinkedIn",
     "description": "",
     "seniority": "",
@@ -671,29 +624,6 @@
       "Título altamente aderente à trilha 'Estágio em Desenvolvimento de Software & Web'"
     ],
     "published_at": "Há 1 semana",
-    "raw_data": {}
-  },
-  {
-    "id": "li_4492244616",
-    "title": "ESTAGIARIO EM DESENVOLVIMENTO - BELO HORIZONTE",
-    "company": "VGX Contact Center",
-    "location": "Belo Horizonte e Região",
-    "city": "",
-    "state": "",
-    "is_remote": true,
-    "modality": "Remoto",
-    "url": "https://br.linkedin.com/jobs/view/estagiario-em-desenvolvimento-belo-horizonte-at-vgx-contact-center-4492244616",
-    "source": "LinkedIn",
-    "description": "",
-    "seniority": "",
-    "track_matched": "Estágio em Desenvolvimento de Software & Web",
-    "match_score": 55.0,
-    "score_reasons": [
-      "Nível de senioridade perfeito (Estágio/Júnior/Trainee)",
-      "Modalidade 100% Remota (máxima conveniência)",
-      "Título altamente aderente à trilha 'Estágio em Desenvolvimento de Software & Web'"
-    ],
-    "published_at": "Há 1 mês",
     "raw_data": {}
   }
 ]
